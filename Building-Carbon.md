@@ -3,7 +3,7 @@ The project has been successfully built using:
   - Visual Studio 2019/2022 (🪟)
   - Visual Studio Code (🪟, 🐧)
 
-## Preparing the buildroot
+# Preparing the buildroot
 
 1. ⬇️ Clone [the project][1] on your machine.
 2. 📂 Go to the `Tools\Build\win` folder.
