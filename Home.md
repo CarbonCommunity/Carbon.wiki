@@ -1,3 +1,4 @@
+# Build status
 <img src="https://github.com/Carbon-Modding/Carbon.Core/actions/workflows/edge-build.yml/badge.svg" />
 <img src="https://github.com/Carbon-Modding/Carbon.Core/actions/workflows/preview-build.yml/badge.svg" />
 <img src="https://github.com/Carbon-Modding/Carbon.Core/actions/workflows/production-build.yml/badge.svg" />
