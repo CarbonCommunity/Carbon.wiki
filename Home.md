@@ -7,11 +7,25 @@
 <img src="https://github.com/Carbon-Modding/Carbon.Core/actions/workflows/rust-aux02-build.yml/badge.svg" />
 <img src="https://github.com/Carbon-Modding/Carbon.Core/actions/workflows/rust-staging-build.yml/badge.svg" />
 
+## Flavors
+Carbon has three different main flavors.
+
+- 🥇 [Production]: the most stable version,
+- 🥈 [Preview]: the preview version, could be unstable,
+- 🥉 [Edge]: the bleeding edge, where new things are born 🍼.
+
+In general most people is advised to get the latest stable version which is the only one considered to be production ready.
+
+[production]: https://github.com/Carbon-Modding/Carbon.Core/releases/latest
+[preview]: https://github.com/Carbon-Modding/Carbon.Core/releases/tag/preview_build
+[edge]: https://github.com/Carbon-Modding/Carbon.Core/releases/tag/edge_build
+
+[discord]: https://discord.gg/eXPcNKK4yd
+[documentation]: https://carboncommunity.gitbook.io/docs
+
 ## Building Carbon
 This following instructions were written for 🪟 Windows environments but Carbon can be built on 🐧 Linux hosts as well.
-
-The project has been successfully built using:
-Visual Studio 2019/2022 (🪟) and Visual Studio Code (🪟, 🐧)
+The project has been successfully built using either Visual Studio 2019/2022 or Visual Studio Code.
 
 ### Preparing the buildroot
 
