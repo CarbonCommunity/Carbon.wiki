@@ -25,7 +25,7 @@ In general most people is advised to get the latest stable version which is the 
 
 ## Building Carbon
 This following instructions were written for 🪟 Windows environments but Carbon can be built on 🐧 Linux hosts as well.
-The project has been successfully built using either Visual Studio 2019/2022 or Visual Studio Code.
+The project has been successfully built using either Visual Studio 2019/2022 or Visual Studio Code or Rider.
 
 ### Preparing the buildroot
 
